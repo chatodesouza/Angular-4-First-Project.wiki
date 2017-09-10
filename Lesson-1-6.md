@@ -1,0 +1,2 @@
+1. We installed node.js for npm and angular/cli. Then, we executed "ng serve" via Git Bash opened in project path. (i.e. C:\Users\PC_NAME\Desktop\angular4\udemy\my-first-app)
+2. After we keep Git Bash working that we commanded as 'ng serve', we just navigated to http://localhost:4200/ to see our default project html page, served by working 'ng serve' command.
